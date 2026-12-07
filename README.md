@@ -19,14 +19,7 @@ Data & AI Tooling     : Databricks (Spark SQL, Unity Catalog), Azure Data Factor
 Networking            : Cloudflare Tunnels, Tailscale, Pi-hole DNS, REST APIs
 ```
 
-## ⭐ Featured Projects
 
-| Project | Description | Links |
-|---|---|---|
-| **OKiR** | Open-source hybrid HRM & project management platform featuring AI co-agents with Human-in-the-Loop (HITL) approval workflows | [Repository](#) |
-| **ShopCast** | WhatsApp-native commerce platform built for neighborhood retailers *(3rd Prize — Pitchathon)* | [Repository](#) |
-| **Proxmox Homelab** | Self-hosted multi-node cluster running Docker services, Pi-hole DNS, Home Assistant, Cloudflare Tunnels, and Tailscale | [Overview](#) |
-| **ESP32-S3 Smart Kiosk** | Automated waste segregation hardware build using ESP32-S3, HX711 load cells, servos, and LVGL UI | [Repository](#) |
 
 ## 📊 GitHub Stats
 <p align="center">
