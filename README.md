@@ -1,4 +1,5 @@
 # Hi, I’m **Aravind MV** (`mr-mister007`) 👋
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d31b8ca9-886c-47fe-85c6-f5863fd3db03" />
 
 Software & DevOps Engineer building production AI applications, containerized cloud infrastructure, and agentic developer tooling.
 
