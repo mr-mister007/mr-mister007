@@ -1,5 +1,5 @@
 # Hi, I’m **Aravind MV** (`mr-mister007`) 👋
-<img width="1600" height="1200" alt="image" src="[https://github.com/user-attachments/assets/d31b8ca9-886c-47fe-85c6-f5863fd3db03](https://private-user-images.githubusercontent.com/74038190/240906093-9be4d344-6782-461a-b5a6-32a07bf7b34e.gif)" />
+# Hi, I’m **Aravind MV** (`mr-mister007`) <img src="https://user-images.githubusercontent.com/74038190/240906093-9be4d344-6782-461a-b5a6-32a07bf7b34e.gif" width="32" alt="gif" />
 
 Software & DevOps Engineer building production AI applications, containerized cloud infrastructure, and agentic developer tooling.
 
